@@ -1,50 +1,50 @@
 [
   {
-    "title": "The CIA is reportedly sharing top-secret intelligence with private US AI companies for the first time",
-    "url": "https://the-decoder.com/the-cia-is-reportedly-sharing-top-secret-intelligence-with-private-us-ai-companies-for-the-first-time/",
+    "title": "Google releases Gemini Transcribe 1 and Gemini Transcribe Live 1 with lower prices and fewer errors",
+    "url": "https://the-decoder.com/google-releases-gemini-transcribe-1-and-gemini-transcribe-live-1-with-lower-prices-and-fewer-errors/",
     "source": "The Decoder",
-    "published_at": "2026-12-09T19:14:55.000Z"
+    "published_at": "2026-12-10T20:55:33.000Z"
   },
   {
-    "title": "OpenAI says its internal model&#039;s compute-driven jump unlocks &quot;exciting frontier capabilities&quot;",
-    "url": "https://the-decoder.com/openai-says-its-internal-models-compute-driven-jump-unlocks-exciting-frontier-capabilities/",
+    "title": "Anthropic officially launches Claude Duet in more than 150 countries without a waitlist",
+    "url": "https://the-decoder.com/anthropic-officially-launches-claude-duet-in-more-than-150-countries-without-a-waitlist/",
     "source": "The Decoder",
-    "published_at": "2026-12-09T18:51:07.000Z"
+    "published_at": "2026-12-10T20:20:21.000Z"
   },
   {
-    "title": "Google brings rival AI models into its Gemini business agent while launching &quot;Minis&quot; as AI teammates",
-    "url": "https://the-decoder.com/google-brings-rival-ai-models-into-its-gemini-business-agent-while-launching-minis-as-ai-teammates/",
+    "title": "Black Forest Labs releases Flung 8B, its first language model built with its Flux image-generation technique",
+    "url": "https://the-decoder.com/black-forest-labs-releases-flung-8b-its-first-language-model-built-with-its-flux-image-generation-technique/",
     "source": "The Decoder",
-    "published_at": "2026-12-09T17:59:47.000Z"
+    "published_at": "2026-12-10T19:35:48.000Z"
   },
   {
-    "title": "Gemini 4 Carbon nears human practice gains on Earthborne Rangers",
-    "url": "https://the-decoder.com/gemini-4-carbon-nears-human-practice-gains-on-earthborne-rangers/",
+    "title": "UK court rules an AI model trained on copyrighted photos isn&#039;t itself a copyright violation",
+    "url": "https://the-decoder.com/uk-court-rules-ai-model-weights-arent-an-infringing-copy/",
     "source": "The Decoder",
-    "published_at": "2026-12-09T17:17:03.000Z"
+    "published_at": "2026-12-10T19:01:31.000Z"
   },
   {
-    "title": "Unclear ownership and superficial security checks leave companies weeks behind AI-driven attackers, SACR finds",
-    "url": "https://the-decoder.com/unclear-ownership-and-superficial-security-checks-leave-companies-weeks-behind-ai-driven-attackers-sacr-finds/",
+    "title": "Claude helped a researcher find a dwarf planet candidate hiding in plain sight in public data",
+    "url": "https://the-decoder.com/claude-helped-a-researcher-find-a-dwarf-planet-candidate-hiding-in-plain-sight-in-public-data/",
     "source": "The Decoder",
-    "published_at": "2026-12-09T09:49:28.000Z"
+    "published_at": "2026-12-10T16:40:59.000Z"
   },
   {
-    "title": "Anthropic bans cryptanalysis with Claude as its own mathematician claims breakthroughs in number theory",
-    "url": "https://the-decoder.com/anthropic-bans-cryptanalysis-with-claude-as-its-own-mathematician-claims-breakthroughs-in-number-theory/",
+    "title": "How a Swiss startup turned 50,000 neural networks into training data for a single AI model",
+    "url": "https://the-decoder.com/how-a-swiss-startup-turned-50000-neural-networks-into-training-data-for-a-single-ai-model/",
     "source": "The Decoder",
-    "published_at": "2026-12-08T21:03:07.000Z"
+    "published_at": "2026-12-10T12:46:43.000Z"
   },
   {
-    "title": "Google takes aim at Photoshop with its new Nano Banana 3 image model",
-    "url": "https://the-decoder.com/google-takes-aim-at-photoshop-with-its-new-nano-banana-3-image-model/",
+    "title": "AI image and video startup Black Forest Labs moves into manufacturing robots by acquiring mimic robotics",
+    "url": "https://the-decoder.com/ai-image-and-video-startup-black-forest-labs-moves-into-manufacturing-robots-by-acquiring-mimic-robotics/",
     "source": "The Decoder",
-    "published_at": "2026-12-08T19:18:26.000Z"
+    "published_at": "2026-12-10T11:58:48.000Z"
   },
   {
-    "title": "Anthropic tells companies to check whether simple code will do before building an AI agent",
-    "url": "https://the-decoder.com/anthropic-tells-companies-to-check-whether-simple-code-will-do-before-building-an-ai-agent/",
+    "title": "Anthropic&#039;s unreleased internal model reasoned about how its answers would change future training updates before post-training even started",
+    "url": "https://the-decoder.com/anthropics-unreleased-internal-model-reasoned-about-how-its-answers-would-change-future-training-updates-before-post-training-even-started/",
     "source": "The Decoder",
-    "published_at": "2026-12-08T13:11:17.000Z"
+    "published_at": "2026-12-10T09:27:12.000Z"
   }
 ]
