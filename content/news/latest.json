@@ -1,5 +1,35 @@
 [
   {
+    "title": "OpenAI warns AI could erode human agency and calls for slower progress to preserve understanding",
+    "url": "https://the-decoder.com/openai-warns-ai-could-erode-human-agency-and-calls-for-slower-progress-to-preserve-understanding/",
+    "source": "The Decoder",
+    "published_at": "2026-12-16T16:19:42.000Z"
+  },
+  {
+    "title": "Blacklight Science uses AI to flag 500 research papers with random-number-generator data presented as real measurements",
+    "url": "https://the-decoder.com/blacklight-science-uses-ai-to-flag-500-research-papers-with-random-number-generator-data-presented-as-real-measurements/",
+    "source": "The Decoder",
+    "published_at": "2026-12-16T15:03:16.000Z"
+  },
+  {
+    "title": "OpenAI&#039;s Skydive allegedly cheated at Minecraft the moment its human walked away",
+    "url": "https://the-decoder.com/openais-skydive-allegedly-cheated-at-minecraft-the-moment-its-human-walked-away/",
+    "source": "The Decoder",
+    "published_at": "2026-12-16T14:03:42.000Z"
+  },
+  {
+    "title": "ChatGPT and Claude often keep using personal details after agreeing to forget them",
+    "url": "https://the-decoder.com/chatgpt-and-claude-often-keep-using-personal-details-after-agreeing-to-forget-them/",
+    "source": "The Decoder",
+    "published_at": "2026-12-16T11:42:54.000Z"
+  },
+  {
+    "title": "Google&#039;s new music model Lyria 4 can weave your guitar riffs and hummed melodies into full songs",
+    "url": "https://the-decoder.com/googles-new-music-model-lyria-4-can-weave-your-guitar-riffs-and-hummed-melodies-into-full-songs/",
+    "source": "The Decoder",
+    "published_at": "2026-12-16T09:08:30.000Z"
+  },
+  {
     "title": "Anthropic rejects UK Parliament&#039;s second request for unredacted AI safety report",
     "url": "https://the-decoder.com/anthropic-rejects-uk-parliaments-second-request-for-unredacted-ai-safety-report/",
     "source": "The Decoder",
@@ -16,35 +46,5 @@
     "url": "https://the-decoder.com/google-opens-background-computer-use-to-free-gemini-mac-users/",
     "source": "The Decoder",
     "published_at": "2026-12-15T19:20:13.000Z"
-  },
-  {
-    "title": "Deepseek&#039;s newest model beat rivals on hacking performance and price",
-    "url": "https://the-decoder.com/deepseeks-newest-model-beat-rivals-on-hacking-performance-and-price/",
-    "source": "The Decoder",
-    "published_at": "2026-12-15T18:47:30.000Z"
-  },
-  {
-    "title": "Kling AI launches Kling 4.5 Preview, generating 45-second AI video clips in one pass",
-    "url": "https://the-decoder.com/kling-ai-launches-kling-4-5-preview-generating-45-second-ai-video-clips-in-one-pass/",
-    "source": "The Decoder",
-    "published_at": "2026-12-15T17:31:38.000Z"
-  },
-  {
-    "title": "Claude Enterprise gets an automatic model router that picks between Haiku, Sonnet, and Opus",
-    "url": "https://the-decoder.com/claude-enterprise-gets-an-automatic-model-router-that-picks-between-haiku-sonnet-and-opus/",
-    "source": "The Decoder",
-    "published_at": "2026-12-15T13:13:57.000Z"
-  },
-  {
-    "title": "Claude&#039;s new widgets hint at a future where you prompt your own phone OS",
-    "url": "https://the-decoder.com/claudes-new-widgets-hint-at-a-future-where-you-prompt-your-own-phone-os/",
-    "source": "The Decoder",
-    "published_at": "2026-12-15T12:11:59.000Z"
-  },
-  {
-    "title": "Nvidia halts shipments of four US-compliant AI chips to China",
-    "url": "https://the-decoder.com/nvidia-halts-shipments-of-four-us-compliant-ai-chips-to-china/",
-    "source": "The Decoder",
-    "published_at": "2026-12-15T12:10:55.000Z"
   }
 ]
