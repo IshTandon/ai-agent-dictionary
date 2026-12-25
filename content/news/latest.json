@@ -1,5 +1,29 @@
 [
   {
+    "title": "AI agents still struggle to turn meeting videos into finished file edits, study shows",
+    "url": "https://the-decoder.com/ai-agents-still-struggle-to-turn-meeting-videos-into-finished-file-edits-study-shows/",
+    "source": "The Decoder",
+    "published_at": "2026-12-25T10:15:53.000Z"
+  },
+  {
+    "title": "New text models aim to fool AI detectors into thinking a human wrote the text",
+    "url": "https://the-decoder.com/new-text-models-aim-to-fool-ai-detectors-into-thinking-a-human-wrote-the-text/",
+    "source": "The Decoder",
+    "published_at": "2026-12-25T09:20:41.000Z"
+  },
+  {
+    "title": "Even top AI agents still miss nearly a third of everyday tasks, new Google Deepmind benchmark finds",
+    "url": "https://the-decoder.com/even-top-ai-agents-still-miss-nearly-a-third-of-everyday-tasks-new-google-deepmind-benchmark-finds/",
+    "source": "The Decoder",
+    "published_at": "2026-12-25T08:00:10.000Z"
+  },
+  {
+    "title": "How Claude Code&#039;s creator Boris Cherny changed the way he works with his own tool",
+    "url": "https://the-decoder.com/how-claude-codes-creator-boris-cherny-changed-the-way-he-works-with-his-own-tool/",
+    "source": "The Decoder",
+    "published_at": "2026-12-24T15:01:33.000Z"
+  },
+  {
     "title": "Gemini Helium for cyber is Google&#039;s latest AI model for cyber defense",
     "url": "https://the-decoder.com/gemini-helium-for-cyber-is-googles-latest-ai-model-for-cyber-defense/",
     "source": "The Decoder",
@@ -22,29 +46,5 @@
     "url": "https://the-decoder.com/mathematicians-call-for-boycott-of-anthropic-researcher-over-millions-spent-on-supposedly-historic-proofs-they-dismiss-as-leanslop/",
     "source": "The Decoder",
     "published_at": "2026-12-24T09:45:30.000Z"
-  },
-  {
-    "title": "ChatGPT and Codex now turn text prompts into layered stereo audio tracks",
-    "url": "https://the-decoder.com/chatgpt-and-codex-now-turn-text-prompts-into-layered-stereo-audio-tracks/",
-    "source": "The Decoder",
-    "published_at": "2026-12-24T08:50:06.000Z"
-  },
-  {
-    "title": "Anthropic&#039;s &quot;shadow company&quot; of AI agents shows just how weird the future of work could get",
-    "url": "https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get/",
-    "source": "The Decoder",
-    "published_at": "2026-12-23T20:23:10.000Z"
-  },
-  {
-    "title": "Google Creative Lab open-sources eight skills that teach AI agents music theory and browser audio",
-    "url": "https://the-decoder.com/google-creative-lab-open-sources-eight-skills-that-teach-ai-agents-music-theory-and-browser-audio/",
-    "source": "The Decoder",
-    "published_at": "2026-12-23T15:45:06.000Z"
-  },
-  {
-    "title": "Coding agents can pause their own work to rewrite the software that runs them",
-    "url": "https://the-decoder.com/coding-agents-can-pause-their-own-work-to-rewrite-the-software-that-runs-them/",
-    "source": "The Decoder",
-    "published_at": "2026-12-23T15:06:09.000Z"
   }
 ]
