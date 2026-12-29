@@ -1,5 +1,41 @@
 [
   {
+    "title": "Anthropic apologizes for secretly collecting Claude users&#039; device data and says it&#039;s deleting it",
+    "url": "https://the-decoder.com/anthropic-apologizes-for-secretly-collecting-claude-users-device-data-and-says-its-deleting-it/",
+    "source": "The Decoder",
+    "published_at": "2026-12-29T14:02:07.000Z"
+  },
+  {
+    "title": "OpenAI prioritizes revenue and efficiency over user growth ahead of its planned IPO",
+    "url": "https://the-decoder.com/openai-prioritizes-revenue-and-efficiency-over-user-growth-ahead-of-its-planned-ipo/",
+    "source": "The Decoder",
+    "published_at": "2026-12-29T11:00:10.000Z"
+  },
+  {
+    "title": "AI coding agents work better and cheaper when you fire their boss, Microsoft tests suggest",
+    "url": "https://the-decoder.com/ai-coding-agents-work-better-and-cheaper-when-you-fire-their-boss-microsoft-tests-suggest/",
+    "source": "The Decoder",
+    "published_at": "2026-12-29T10:16:13.000Z"
+  },
+  {
+    "title": "Amazon&#039;s Health AI points out potential security flaws in its own code",
+    "url": "https://the-decoder.com/amazons-health-ai-points-out-potential-security-flaws-in-its-own-code/",
+    "source": "The Decoder",
+    "published_at": "2026-12-29T10:01:39.000Z"
+  },
+  {
+    "title": "OpenAI&#039;s Codex Cloud brings live previews of iPhone and iPad apps to your browser",
+    "url": "https://the-decoder.com/openais-codex-cloud-brings-live-previews-of-iphone-and-ipad-apps-to-your-browser/",
+    "source": "The Decoder",
+    "published_at": "2026-12-29T09:35:14.000Z"
+  },
+  {
+    "title": "Vague prompts are holding your AI coding agent back, new benchmark shows",
+    "url": "https://the-decoder.com/vague-prompts-are-holding-your-ai-coding-agent-back-new-benchmark-shows/",
+    "source": "The Decoder",
+    "published_at": "2026-12-28T18:41:12.000Z"
+  },
+  {
     "title": "Anthropic faces criticism over hidden data collection in Claude apps",
     "url": "https://the-decoder.com/anthropic-faces-criticism-over-hidden-data-collection-in-claude-apps/",
     "source": "The Decoder",
@@ -10,41 +46,5 @@
     "url": "https://the-decoder.com/users-could-be-liable-for-what-ai-agents-do-even-when-they-have-little-control-over-them/",
     "source": "The Decoder",
     "published_at": "2026-12-28T15:14:57.000Z"
-  },
-  {
-    "title": "Google will ban AI agents from accessing its ad manager platforms starting in January 2027",
-    "url": "https://the-decoder.com/google-will-ban-ai-agents-from-accessing-its-ad-platforms-starting-in-january-2027/",
-    "source": "The Decoder",
-    "published_at": "2026-12-28T11:45:23.000Z"
-  },
-  {
-    "title": "Your job is safe for now only because AI is still terrible at working together, Deepmind researchers say",
-    "url": "https://the-decoder.com/your-job-is-safe-for-now-only-because-ai-is-still-terrible-at-working-together-deepmind-researchers-say/",
-    "source": "The Decoder",
-    "published_at": "2026-12-28T11:11:06.000Z"
-  },
-  {
-    "title": "AI agents and AI-assisted peer reviews are standardizing statistical methods across science",
-    "url": "https://the-decoder.com/ai-agents-and-ai-assisted-peer-reviews-are-standardizing-statistical-methods-across-science/",
-    "source": "The Decoder",
-    "published_at": "2026-12-28T10:24:36.000Z"
-  },
-  {
-    "title": "Trump warns tighter US chip export controls could trigger World War III and a Taiwan attack",
-    "url": "https://the-decoder.com/trump-warns-tighter-us-chip-export-controls-could-trigger-world-war-iii-and-a-taiwan-attack/",
-    "source": "The Decoder",
-    "published_at": "2026-12-28T09:00:37.000Z"
-  },
-  {
-    "title": "Google Deepmind rolls out new safeguards to stop Gemini from helping break encryption",
-    "url": "https://the-decoder.com/google-deepmind-rolls-out-new-safeguards-to-stop-gemini-from-helping-break-encryption/",
-    "source": "The Decoder",
-    "published_at": "2026-12-27T18:35:03.000Z"
-  },
-  {
-    "title": "AI models think GPT-6.2 Astra is hilarious, humans don&#039;t",
-    "url": "https://the-decoder.com/ai-models-think-gpt-6-2-astra-is-hilarious-humans-dont/",
-    "source": "The Decoder",
-    "published_at": "2026-12-27T15:09:44.000Z"
   }
 ]
