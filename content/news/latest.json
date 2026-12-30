@@ -1,5 +1,35 @@
 [
   {
+    "title": "Alibaba says Qwen-Image-3.5 can preserve image details through hundreds of edits",
+    "url": "https://the-decoder.com/alibaba-says-qwen-image-3-5-can-preserve-image-details-through-hundreds-of-edits/",
+    "source": "The Decoder",
+    "published_at": "2026-12-30T13:26:54.000Z"
+  },
+  {
+    "title": "Anthropic limits Zero Data Retention for businesses using Claude Opus 5.6",
+    "url": "https://the-decoder.com/anthropic-limits-zero-data-retention-for-businesses-using-claude-opus-5-6/",
+    "source": "The Decoder",
+    "published_at": "2026-12-30T11:21:33.000Z"
+  },
+  {
+    "title": "Alphabet calls the Gemini code theft &quot;material&quot; but won&#039;t say whether model weights were stolen too",
+    "url": "https://the-decoder.com/alphabet-calls-the-gemini-code-theft-material-but-wont-say-whether-model-weights-were-stolen-too/",
+    "source": "The Decoder",
+    "published_at": "2026-12-30T10:08:23.000Z"
+  },
+  {
+    "title": "Meta AI chief Alexandr Wang says his remarks about humans being &quot;so stupid&quot; that AI will replace them were a thought experiment",
+    "url": "https://the-decoder.com/meta-ai-chief-alexandr-wang-says-his-remarks-about-humans-being-so-stupid-that-ai-will-replace-them-were-a-thought-experiment/",
+    "source": "The Decoder",
+    "published_at": "2026-12-30T09:41:34.000Z"
+  },
+  {
+    "title": "Someone may have proved part of the &quot;grand unified theory of mathematics&quot; with AI",
+    "url": "https://the-decoder.com/someone-may-have-proved-part-of-the-grand-unified-theory-of-mathematics-with-ai/",
+    "source": "The Decoder",
+    "published_at": "2026-12-29T19:06:07.000Z"
+  },
+  {
     "title": "Anthropic apologizes for secretly collecting Claude users&#039; device data and says it&#039;s deleting it",
     "url": "https://the-decoder.com/anthropic-apologizes-for-secretly-collecting-claude-users-device-data-and-says-its-deleting-it/",
     "source": "The Decoder",
@@ -16,35 +46,5 @@
     "url": "https://the-decoder.com/ai-coding-agents-work-better-and-cheaper-when-you-fire-their-boss-microsoft-tests-suggest/",
     "source": "The Decoder",
     "published_at": "2026-12-29T10:16:13.000Z"
-  },
-  {
-    "title": "Amazon&#039;s Health AI points out potential security flaws in its own code",
-    "url": "https://the-decoder.com/amazons-health-ai-points-out-potential-security-flaws-in-its-own-code/",
-    "source": "The Decoder",
-    "published_at": "2026-12-29T10:01:39.000Z"
-  },
-  {
-    "title": "OpenAI&#039;s Codex Cloud brings live previews of iPhone and iPad apps to your browser",
-    "url": "https://the-decoder.com/openais-codex-cloud-brings-live-previews-of-iphone-and-ipad-apps-to-your-browser/",
-    "source": "The Decoder",
-    "published_at": "2026-12-29T09:35:14.000Z"
-  },
-  {
-    "title": "Vague prompts are holding your AI coding agent back, new benchmark shows",
-    "url": "https://the-decoder.com/vague-prompts-are-holding-your-ai-coding-agent-back-new-benchmark-shows/",
-    "source": "The Decoder",
-    "published_at": "2026-12-28T18:41:12.000Z"
-  },
-  {
-    "title": "Anthropic faces criticism over hidden data collection in Claude apps",
-    "url": "https://the-decoder.com/anthropic-faces-criticism-over-hidden-data-collection-in-claude-apps/",
-    "source": "The Decoder",
-    "published_at": "2026-12-28T15:38:17.000Z"
-  },
-  {
-    "title": "Users could be liable for what AI agents do, even when they have little control over them",
-    "url": "https://the-decoder.com/users-could-be-liable-for-what-ai-agents-do-even-when-they-have-little-control-over-them/",
-    "source": "The Decoder",
-    "published_at": "2026-12-28T15:14:57.000Z"
   }
 ]
